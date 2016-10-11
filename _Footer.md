@@ -1,1 +1,1 @@
-[Weibo](http://www.weibo.com/cantywei)
+Keep going, singing and doing, you will be the shinny star sooner.
