@@ -20,6 +20,18 @@ import shutil
 shutil.rmtree(r'hello')
 ```
 
+# Create a file
+```python
+f = open(r'file.name', 'w')
+f.close()
+```
+
+# Delete a file
+```python
+import os
+os.remove(r'file.name')
+```
+
 + To determine whether a folder or a file exists
 ```python
 import os
